@@ -1,23 +1,40 @@
-# OSProject
+# OSProject — Unix-like Course Registration Shell in C
 
-An Operating Systems project written in C, implementing a course registration shell system with support for student and lecturer roles.
+## Overview
+OSProject is an Operating Systems project written in C that implements a Unix-like shell system for academic course registration.  
+The system supports separate student and lecturer roles, login flows, course approval, schedule creation, course freezing, and file-based permission handling.
 
-## Project Structure
+The project demonstrates low-level systems programming concepts including process management, file operations, role-based command execution, and shell-style user interaction.
 
-- **Lec_shell.c** — Lecturer shell interface
-- **Std_shell.c** — Student shell interface
-- **Locked_shell.c** — Locked/unauthorized shell
-- **LoginStudent.c** — Student login logic
-- **LoginLecturer.c** — Lecturer login logic
-- **Approve.c** — Course approval logic
-- **DeleteStudent.c** — Remove a student from a course
-- **Freeze.c** — Freeze course registration
-- **GetNewCourse.c** — Fetch/add a new course
-- **GetSchedule.c** — Retrieve schedule information
-- **MakeSchedule.c** — Build a schedule
-- **SetCourses.c** — Set available courses
-- **ShowCourses.c** — Display courses
+## Key Features
+- Student and lecturer shell interfaces
+- Role-based login and command access
+- Course registration and approval workflow
+- Schedule creation and retrieval
+- Course freezing and student deletion logic
+- File-based data storage and permission control
+- Modular C implementation with separated command handlers
 
-## Build
+## Technologies
+- C
+- POSIX / system-level programming concepts
+- File I/O
+- Process management
+- Visual Studio / C project structure
 
-Open `HW1OS.sln` in Visual Studio and build the solution.
+## System Architecture
+
+```text
+User
+ |
+ v
+Login Flow
+ |
+ +--> Student Shell ----> Course Registration / Schedule View
+ |
+ +--> Lecturer Shell ---> Approve / Freeze / Delete / Set Courses
+ |
+ +--> Locked Shell -----> Unauthorized / Restricted Access
+ |
+ v
+File-Based Storage
